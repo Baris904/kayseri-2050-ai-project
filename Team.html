@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Section</title>
+    <!-- Tailwind CSS CDN for easy styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font for a clean, modern look -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+    </style>
+</head>
+<body class="p-8">
+
+    <!-- Taskbar/Navigation Menu -->
+    <nav class="bg-gray-800 text-white rounded-xl shadow-lg p-4 mb-8 flex items-center justify-between">
+        <!-- Logo or brand name -->
+        <a href="index.html" class="text-2xl font-bold text-white hover:text-blue-300 transition-colors duration-300">EcoScan</a>
+        
+        <!-- Navigation Links -->
+        <div class="space-x-6">
+                <li><a href="SSS.html" class="text-white hover:text-blue-400 transition-colors duration-300">SSS</a></li>
+                <li><a href="About Me.html" class="text-white hover:text-blue-400 transition-colors duration-300">Hakkımda</a></li>
+                <li><a href="Problem.html" class="text-white hover:text-blue-400 transition-colors duration-300">Problem</a></li>
+                <li><a href="Solution.html" class="text-white hover:text-blue-400 transition-colors duration-300">Solution</a></li>
+                <li><a href="Team.html" class="text-white hover:text-blue-400 transition-colors duration-300">Team</a></li>
+                <li><a href="Pricing.html" class="text-white hover:text-blue-400 transition-colors duration-300">Pricing</a></li>
+                <li><a href="Contact.html" class="text-white hover:text-blue-400 transition-colors duration-300">İletişim</a></li>
+              
+        </div>
+    </nav>
+
+    <!-- Team Section -->
+    <section class="team-section py-16 bg-white rounded-xl shadow-lg">
+        <!-- Centered Title and Subtitle -->
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-2">Takımımız</h2>
+            <h3 class="text-xl md:text-2xl font-medium text-gray-700">İşin arkasındaki yetenekli yüzlerle tanışın.</h3>
+        </div>
+
+        <!-- Circular Profile Grid -->
+        <div class="profile-grid container mx-auto flex flex-wrap justify-center gap-8 px-4">
+            
+            <!-- Profile 1 -->
+            <div class="flex flex-col items-center text-center">
+                <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden shadow-xl transform transition-transform duration-300 hover:scale-110">
+                    <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=1780&auto=format&fit=crop"
+                         alt="Team member 1 profile picture"
+                         class="w-full h-full object-cover">
+                </div>
+                <h4 class="mt-4 font-semibold text-lg text-gray-900">John Doe</h4>
+                <p class="text-sm text-gray-600">CEO & Founder</p>
+            </div>
+
+            <!-- Profile 2 -->
+            <div class="flex flex-col items-center text-center">
+                <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden shadow-xl transform transition-transform duration-300 hover:scale-110">
+                    <img src="shared-assets/mehmet.jpg"
+                         alt="Team member 2 profile picture"
+                         class="w-full h-full object-cover">
+                </div>
+                <h4 class="mt-4 font-semibold text-lg text-gray-900">Jane Smith</h4>
+                <p class="text-sm text-gray-600">Chief Engineer</p>
+            </div>
+            
+            <!-- Profile 3 -->
+            <div class="flex flex-col items-center text-center">
+                <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden shadow-xl transform transition-transform duration-300 hover:scale-110">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=1887&auto=format&fit=crop"
+                         alt="Team member 3 profile picture"
+                         class="w-full h-full object-cover">
+                </div>
+                <h4 class="mt-4 font-semibold text-lg text-gray-900">Mike Johnson</h4>
+                <p class="text-sm text-gray-600">Lead Designer</p>
+            </div>
+
+            <!-- Profile 4 -->
+            <div class="flex flex-col items-center text-center">
+                <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden shadow-xl transform transition-transform duration-300 hover:scale-110">
+                    <img src="shared-assets/women.jpg"
+                         alt="Team member 4 profile picture"
+                         class="w-full h-full object-cover">
+                </div>
+                <h4 class="mt-4 font-semibold text-lg text-gray-900">Sarah Brown</h4>
+                <p class="text-sm text-gray-600">Marketing Director</p>
+            </div>
+
+            <!-- Profile 5 -->
+            <div class="flex flex-col items-center text-center">
+                <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden shadow-xl transform transition-transform duration-300 hover:scale-110">
+                    <img src="shared-assets/muhittin.png"
+                         alt="Team member 5 profile picture"
+                         class="w-full h-full object-cover">
+                </div>
+                <h4 class="mt-4 font-semibold text-lg text-gray-900">Emily White</h4>
+                <p class="text-sm text-gray-600">Product Manager</p>
+            </div>
+
+            <!-- Profile 6 -->
+            <div class="flex flex-col items-center text-center">
+                <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden shadow-xl transform transition-transform duration-300 hover:scale-110">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1888&auto=format&fit=crop"
+                         alt="Team member 6 profile picture"
+                         class="w-full h-full object-cover">
+                </div>
+                <h4 class="mt-4 font-semibold text-lg text-gray-900">David Wilson</h4>
+                <p class="text-sm text-gray-600">Developer</p>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
